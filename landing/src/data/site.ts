@@ -34,7 +34,7 @@ export const LICENSE_URL = `${GITHUB_URL}/blob/main/LICENSE`;
 export const CONTRIBUTING_URL = `${GITHUB_URL}/blob/main/CONTRIBUTING.md`;
 
 // Where people write to us: support, and questions about privacy.
-export const SUPPORT_EMAIL = 'tiendc.hp@gmail.com';
+export const SUPPORT_EMAIL = 'support@hivepaas.com';
 export const ISSUES_URL = `${GITHUB_URL}/issues`;
 
 // The hive's products, for the navbar's Products menu and the footer: this
