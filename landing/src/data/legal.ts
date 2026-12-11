@@ -1,4 +1,4 @@
-// Who sells packwing licenses, for the Terms and the Refund Policy: Paddle's
+// Who sells Packwing licenses, for the Terms and the Refund Policy: Paddle's
 // website review needs the seller named, with a contact. The seller and the
 // Paddle account are HivePaaS's, so these match hivepaas.com's legal pages.
 import { SUPPORT_EMAIL } from './site';

@@ -4,15 +4,15 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE_URL, PORTAL_PRICING_URL, POLICIES_DOC_URL, SHOW_PRICING } from '../data/site';
 
-const pageTitle = 'Pricing — packwing';
+const pageTitle = 'Pricing — Packwing';
 const pageDescription =
-  'packwing is free. Pro is $10 once: yours for good, with a year of new versions, renewed for $7. Enterprise is $2 per person a month, or $20 a year, managed by policy.';
+  'Packwing is free. Pro is $10 once: yours for good, with a year of new versions, renewed for $7. Enterprise is $2 per person a month, or $20 a year, managed by policy.';
 
 const faq = [
   {
     question: 'What does “yours for good” mean?',
     answer:
-      'Pro is bought once, not rented. Every version of packwing released in the year after you buy it stays Pro on your computers for as long as you use it, with no subscription and nothing that runs out.',
+      'Pro is bought once, not rented. Every version of Packwing released in the year after you buy it stays Pro on your computers for as long as you use it, with no subscription and nothing that runs out.',
   },
   {
     question: 'Is Pro the same in the App Store?',
@@ -22,7 +22,7 @@ const faq = [
   {
     question: 'What if my year of updates ends?',
     answer:
-      'The versions you have keep working as Pro. A version released after your year runs as Free until you renew, and packwing tells you so before you update to it, so an update never takes Pro away by surprise. Renewing costs $7 while your year runs and for 90 days after it ends, and adds a year of new versions.',
+      'The versions you have keep working as Pro. A version released after your year runs as Free until you renew, and Packwing tells you so before you update to it, so an update never takes Pro away by surprise. Renewing costs $7 while your year runs and for 90 days after it ends, and adds a year of new versions.',
   },
   {
     question: 'Do security fixes need a renewal?',
@@ -30,9 +30,9 @@ const faq = [
       'No. A fix of a version you have, security fixes among them, stays covered whenever it is released: fixes go out for every version line still in use, and a line your year covers stays Pro with all of them.',
   },
   {
-    question: 'Does packwing send anything?',
+    question: 'Does Packwing send anything?',
     answer:
-      'No. A license key is checked on your computer, and nothing about it is sent anywhere. The one exception is Enterprise’s LicenseRefresh policy, which an organization turns on so that packwing asks for a newer key once a day; it sends the key and nothing else.',
+      'No. A license key is checked on your computer, and nothing about it is sent anywhere. The one exception is Enterprise’s LicenseRefresh policy, which an organization turns on so that Packwing asks for a newer key once a day; it sends the key and nothing else.',
   },
   {
     question: 'Can I get a refund?',
@@ -45,7 +45,7 @@ const siteUrl = `${SITE_URL}/pricing`;
 const offers = {
   '@context': 'https://schema.org',
   '@type': 'Product',
-  name: 'packwing',
+  name: 'Packwing',
   url: siteUrl,
   description: pageDescription,
   offers: [
@@ -70,7 +70,7 @@ const faqData = {
   title={pageTitle}
   description={pageDescription}
   path="/pricing"
-  keywords="packwing pricing, packwing pro, file archiver license, buy once, perpetual license, enterprise file archiver"
+  keywords="Packwing pricing, Packwing pro, file archiver license, buy once, perpetual license, enterprise file archiver"
   jsonLd={[offers, faqData]}
   noindex={!SHOW_PRICING}
 >
@@ -80,7 +80,7 @@ const faqData = {
         <span class="section-tag">Pricing</span>
         <h1 class="section-title"><span class="text-gradient-white">Free to use. Pro to keep.</span></h1>
         <p class="section-desc">
-          packwing is free software, and Free does almost everything. Pro is bought once and is yours for good.
+          Packwing is free software, and Free does almost everything. Pro is bought once and is yours for good.
         </p>
       </div>
 

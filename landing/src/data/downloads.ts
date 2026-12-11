@@ -1,4 +1,4 @@
-// The release the download section offers, and its files: named as packwing's
+// The release the download section offers, and its files: named as Packwing's
 // release names them (docs/updates.md). A new release changes VERSION only.
 //
 // The App Store's app is not one of these files and has its own version there,
@@ -85,7 +85,7 @@ export const systems: Os[] = [
     ],
     steps: [
       'Open the .dmg.',
-      'Drag packwing into Applications.',
+      'Drag Packwing into Applications.',
       'Open it from Applications or Spotlight, or open an archive with it in Finder.',
     ],
     firstRun:
@@ -114,7 +114,7 @@ brew install --cask hivepaas/tap/packwing`,
     ],
     steps: [
       'Run the installer: for everyone, into Program Files (Windows asks for an administrator), or for you alone.',
-      'Start packwing from the Start menu, or right-click a file in Explorer.',
+      'Start Packwing from the Start menu, or right-click a file in Explorer.',
       'pkw, the command line, is in your PATH: open a new terminal to use it.',
       'Updates install themselves when you say so.',
     ],
@@ -153,7 +153,7 @@ brew install --cask hivepaas/tap/packwing`,
       'Debian or Ubuntu: install the .deb with apt.',
       'Fedora: install the .rpm with dnf. openSUSE: with zypper.',
       'When a new version is out, the app shows the commands that install it, with its SHA-256.',
-      'With the .deb, packwing’s items are in Nautilus’s own right-click menu: run nautilus -q once.',
+      'With the .deb, Packwing’s items are in Nautilus’s own right-click menu: run nautilus -q once.',
     ],
     firstRun:
       'The .rpm is not signed: dnf warns and goes on, and zypper needs --no-gpg-checks.',
@@ -230,7 +230,7 @@ install -m 755 pkw_${v}_macos_aarch64/pkw ~/.local/bin/pkw
   },
 ];
 
-// packwing for iPhone and iPad, on the App Store since November 2026. The Mac
+// Packwing for iPhone and iPad, on the App Store since November 2026. The Mac
 // app of the same record is not approved yet: that one is SHOW_APP_STORE.
 export const storeApps: StoreApp[] = [
   {
@@ -242,7 +242,7 @@ export const storeApps: StoreApp[] = [
     note: 'iPhone and iPad · free, with Pro in the app',
     steps: [
       'Open the App Store page and install it, as you would any app.',
-      'Open an archive from Files, or send one to packwing from Mail, Messages or any app’s share sheet.',
+      'Open an archive from Files, or send one to Packwing from Mail, Messages or any app’s share sheet.',
       'Pro, which signs files and holds any number of network storages, is a monthly or yearly subscription bought in the app, on every iPhone, iPad and Mac signed in to your Apple Account.',
       'The App Store updates it.',
     ],
@@ -255,6 +255,6 @@ export const comingSoon: ComingSoon[] = [
   {
     id: 'android',
     name: 'Android',
-    text: 'packwing for Android is coming soon, to open the archives you are sent.',
+    text: 'Packwing for Android is coming soon, to open the archives you are sent.',
   },
 ];

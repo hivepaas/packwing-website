@@ -11,7 +11,7 @@ export const TRACEWING_URL = 'https://tracewing.app';
 // opens it for Buy and Renew.
 export const SHOW_PRICING = true;
 
-// packwing on the App Store: one record for iPhone, iPad and Mac, so one
+// Packwing on the App Store: one record for iPhone, iPad and Mac, so one
 // address. No storefront in it (no /vn/, no /us/), so Apple sends a visitor to
 // their own store. The iOS app is there, and the iOS downloads link to it.
 //
@@ -57,7 +57,7 @@ export const PRODUCT_ID = 'packwing';
 export const PRODUCTS: Product[] = [
   {
     id: 'shellwing',
-    name: 'shellwing',
+    name: 'Shellwing',
     href: SHELLWING_URL,
     icon: '/products/shellwing.svg',
     tagline: 'SSH client',
@@ -66,7 +66,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'tracewing',
-    name: 'tracewing',
+    name: 'Tracewing',
     href: TRACEWING_URL,
     icon: '/products/tracewing.svg',
     tagline: 'HTTP debugging proxy',
@@ -75,7 +75,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'packwing',
-    name: 'packwing',
+    name: 'Packwing',
     href: SITE_URL,
     icon: '/products/packwing.svg',
     tagline: 'File archiver',
