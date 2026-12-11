@@ -7,9 +7,9 @@ export const HIVEPAAS_URL = 'https://hivepaas.com';
 export const SHELLWING_URL = 'https://shellwing.app';
 export const TRACEWING_URL = 'https://tracewing.app';
 // Whether /pricing is offered: in the navbar, the footer and the sitemap, and to
-// search engines. Hidden for now, until the portal sells licenses; the page is
-// still built, as the app's Settings › License opens it for Buy and Renew.
-export const SHOW_PRICING = false;
+// search engines. The page is built either way, as the app's Settings › License
+// opens it for Buy and Renew.
+export const SHOW_PRICING = true;
 
 // packwing on the App Store: one record for iPhone, iPad and Mac, so one
 // address. No storefront in it (no /vn/, no /us/), so Apple sends a visitor to
