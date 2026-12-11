@@ -1,5 +1,5 @@
 ---
-// terms.astro - Terms of Service for buying and using a packwing license,
+// terms.astro - Terms of Service for buying and using a Packwing license,
 // which Paddle's website review asks for. The seller's details are in
 // src/data/legal.ts, as on hivepaas.com, whose Paddle account sells them.
 // Pro is bought once, Enterprise by the seat, as the portal sells them.
@@ -7,16 +7,16 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { legal, GRACE_DAYS, REFUND_DAYS, RENEWAL_WINDOW_DAYS, TRIAL_DAYS } from '../data/legal';
 import { LICENSE_URL, POLICIES_DOC_URL } from '../data/site';
 
-const pageTitle = 'Terms of Service — packwing';
+const pageTitle = 'Terms of Service — Packwing';
 const pageDescription =
-  'The terms for buying and using a packwing license: Pro bought once, Enterprise by the seat. Paddle.com is the merchant of record for orders on the portal; the App Store sells Pro in its apps.';
+  'The terms for buying and using a Packwing license: Pro bought once, Enterprise by the seat. Paddle.com is the merchant of record for orders on the portal; the App Store sells Pro in its apps.';
 ---
 
 <BaseLayout
   title={pageTitle}
   description={pageDescription}
   path="/terms"
-  keywords="packwing terms of service, packwing terms, packwing pro license terms, packwing enterprise terms"
+  keywords="Packwing terms of service, Packwing terms, Packwing pro license terms, Packwing enterprise terms"
 >
   <section class="section prose-top">
     <div class="container">
@@ -27,27 +27,27 @@ const pageDescription =
 
       <div class="prose">
         <p>
-          These terms apply when you buy or use a packwing license key, and when you use the HivePaaS portal at{' '}
-          <a href="https://portal.hivepaas.com">portal.hivepaas.com</a> for it. packwing licenses are sold by{' '}
+          These terms apply when you buy or use a Packwing license key, and when you use the HivePaaS portal at{' '}
+          <a href="https://portal.hivepaas.com">portal.hivepaas.com</a> for it. Packwing licenses are sold by{' '}
           {legal.entityName}, {legal.address} (“we”, “us”). By starting a trial or buying a license, you agree to them.
         </p>
 
-        <h2 id="software">1. packwing and licenses</h2>
+        <h2 id="software">1. Packwing and licenses</h2>
         <ul>
           <li>
-            <strong>packwing is free software.</strong> It is released under the{' '}
+            <strong>Packwing is free software.</strong> It is released under the{' '}
             <a href={LICENSE_URL} target="_blank" rel="noopener noreferrer">GNU General Public License v3.0</a>. These
             terms do not limit any right that license gives you.
           </li>
           <li>
-            <strong>Free has no time limit.</strong> Without a license key, packwing runs as Free, with its limits.
+            <strong>Free has no time limit.</strong> Without a license key, Packwing runs as Free, with its limits.
           </li>
           <li>
             <strong>A license is a key.</strong> A key gives the plan you bought to your account, on your computers.
             Enterprise gives it to as many people as you have seats.
           </li>
           <li>
-            <strong>Nothing is taken away by a license ending.</strong> What packwing made and what you keep in it stay
+            <strong>Nothing is taken away by a license ending.</strong> What Packwing made and what you keep in it stay
             yours, and a policy your organization sets is never held back by a plan.
           </li>
         </ul>
@@ -74,7 +74,7 @@ const pageDescription =
 
         <h2 id="app-store">3. Pro from the App Store</h2>
         <p>
-          In packwing from the App Store, Pro is bought from Apple, under Apple's terms: Apple takes the payment and
+          In Packwing from the App Store, Pro is bought from Apple, under Apple's terms: Apple takes the payment and
           handles its refunds, and section 2 and our Refund Policy do not apply to it.
         </p>
 
@@ -85,7 +85,7 @@ const pageDescription =
             new versions.
           </li>
           <li>
-            Every version of packwing released in that year stays Pro on your computers for as long as you use it, with
+            Every version of Packwing released in that year stays Pro on your computers for as long as you use it, with
             every fix of that version line, security fixes among them.
           </li>
           <li>
@@ -115,17 +115,17 @@ const pageDescription =
         <h2 id="trial">6. The free trial</h2>
         <p>
           The {TRIAL_DAYS}-day trial of Pro needs no card and is not a purchase: nothing is charged, and when it ends
-          packwing runs as Free again unless you buy Pro. There is one trial per account.
+          Packwing runs as Free again unless you buy Pro. There is one trial per account.
         </p>
 
         <h2 id="keys">7. License keys</h2>
         <ul>
           <li>
-            The portal shows your key and emails it to you. packwing checks a key on your computer, and sends nothing
+            The portal shows your key and emails it to you. Packwing checks a key on your computer, and sends nothing
             about it, so it works without internet access.
           </li>
           <li>
-            An organization can turn on Enterprise's <code>LicenseRefresh</code> policy: packwing then asks the portal once
+            An organization can turn on Enterprise's <code>LicenseRefresh</code> policy: Packwing then asks the portal once
             a day for a newer key, sending the key and nothing else (see{' '}
             <a href={POLICIES_DOC_URL} target="_blank" rel="noopener noreferrer">the policies</a>).
           </li>
@@ -158,7 +158,7 @@ const pageDescription =
         <h2 id="availability">10. Availability and support</h2>
         <ul>
           <li>
-            We try to keep the portal available, but do not promise that it always will be. packwing does not depend on
+            We try to keep the portal available, but do not promise that it always will be. Packwing does not depend on
             it: keys are checked on your computer, and a key also arrives by email.
           </li>
           <li>For help, see <a href="/support">Support</a>.</li>
@@ -166,7 +166,7 @@ const pageDescription =
 
         <h2 id="warranty">11. Disclaimer</h2>
         <p>
-          packwing is provided “as is”, as the GPL-3.0 says, and licenses and the portal are provided “as is” too,
+          Packwing is provided “as is”, as the GPL-3.0 says, and licenses and the portal are provided “as is” too,
           without warranties of any kind, to the extent the law allows. This does not affect rights that you have as a
           consumer and that cannot be excluded.
         </p>
