@@ -41,6 +41,21 @@ const faq = [
   },
 ];
 
+// An offer whose price is ex. VAT, as the pricing page says and as
+// hivepaas.com's own structured data states it.
+const offer = (name: string, price: string) => ({
+  '@type': 'Offer',
+  name,
+  price,
+  priceCurrency: 'USD',
+  priceSpecification: {
+    '@type': 'UnitPriceSpecification',
+    price,
+    priceCurrency: 'USD',
+    valueAddedTaxIncluded: false,
+  },
+});
+
 const siteUrl = `${SITE_URL}/pricing`;
 const offers = {
   '@context': 'https://schema.org',
@@ -49,10 +64,10 @@ const offers = {
   url: siteUrl,
   description: pageDescription,
   offers: [
-    { '@type': 'Offer', name: 'Free', price: '0', priceCurrency: 'USD' },
-    { '@type': 'Offer', name: 'Pro', price: '10', priceCurrency: 'USD' },
-    { '@type': 'Offer', name: 'Pro renewal', price: '7', priceCurrency: 'USD' },
-    { '@type': 'Offer', name: 'Enterprise, a person a month', price: '2', priceCurrency: 'USD' },
+    offer('Free', '0'),
+    offer('Pro', '10'),
+    offer('Pro renewal', '7'),
+    offer('Enterprise, a person a month', '2'),
   ],
 };
 const faqData = {
@@ -105,6 +120,7 @@ const faqData = {
           <span class="plan-flag">Bought once</span>
           <h2 class="plan-name">Pro</h2>
           <p class="plan-price"><span class="amount">$10</span><span class="per">once</span></p>
+          <p class="plan-tax">ex.&nbsp;VAT</p>
           <p class="plan-lead">Yours for good, with a year of new versions.</p>
           <ul class="check-list">
             <li>Everything, with any number of storages</li>
@@ -129,6 +145,7 @@ const faqData = {
             <p class="plan-price monthly"><span class="amount">$2</span><span class="per">a person a month</span></p>
             <p class="plan-price yearly"><span class="amount">$20</span><span class="per">a person a year</span></p>
           </div>
+          <p class="plan-tax">ex.&nbsp;VAT</p>
           <p class="plan-lead">Pro for your organization, by the seat.</p>
           <ul class="check-list">
             <li>Everything in Pro, for as many people as you have seats</li>
@@ -148,7 +165,7 @@ const faqData = {
       </div>
 
       <p class="checkout-note">
-        Prices are in US dollars, before any tax your country adds. Checkout is at{' '}
+        Prices are in US dollars, ex.&nbsp;VAT and any other tax your country adds. Checkout is at{' '}
         <a href={PORTAL_PRICING_URL}>portal.hivepaas.com</a>, with{' '}
         <a href="https://www.paddle.com" target="_blank" rel="noopener noreferrer">Paddle</a>{' '}
         as our reseller and merchant of record: Paddle takes the payment, adds the tax, and sends the receipt. See our{' '}
@@ -251,6 +268,13 @@ const faqData = {
   .plan-price .per {
     color: var(--text-secondary);
     font-size: 0.95rem;
+  }
+
+  /* The tax basis, so a price on the card reads the same as the checkout's. */
+  .plan-tax {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin: 0 0 0.5rem;
   }
 
   .plan-lead {
