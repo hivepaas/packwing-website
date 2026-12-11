@@ -93,7 +93,7 @@ export const systems: Os[] = [
     commands: `# Or with Homebrew
 brew install --cask hivepaas/tap/packwing`,
     appStore:
-      'Also on the Mac App Store, in Apple’s sandbox, updated by the App Store, with Pro bought in the app. There it has no pkw, its right-click items are under Quick Actions or Services, it asks once for each folder it works in, and SFTP signs in with a key file you add rather than ~/.ssh. The .dmg has none of these limits.',
+      'Also on the Mac App Store, in Apple’s sandbox, updated by the App Store. Pro there is a monthly or yearly subscription bought in the app, shared with the iPhone and iPad app, and a key bought here counts too. It has no pkw, its right-click items are under Quick Actions or Services, it asks once for each folder it works in, and SFTP signs in with a key file you add rather than ~/.ssh. The .dmg has none of these limits.',
   },
   {
     id: 'windows',

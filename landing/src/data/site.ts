@@ -15,11 +15,12 @@ export const SHOW_PRICING = true;
 // address. No storefront in it (no /vn/, no /us/), so Apple sends a visitor to
 // their own store. The iOS app is there, and the iOS downloads link to it.
 //
-// SHOW_APP_STORE is about the Mac app alone, which Apple has not approved yet:
-// until it does, the note in the macOS downloads and the FAQ entry beside it
-// would promise a Mac app this page cannot deliver.
+// SHOW_APP_STORE is about the Mac app, which Apple approved in December 2026:
+// the store's page asks for macOS 13 or later, the app's own floor, where an
+// iPad app on a Mac would ask for macOS 26 and Apple silicon. It shows the
+// note in the macOS downloads and the FAQ entry beside it.
 export const APP_STORE_URL = 'https://apps.apple.com/app/id6834744685';
-export const SHOW_APP_STORE = false;
+export const SHOW_APP_STORE = true;
 
 // Where a license is bought, renewed and tried: HivePaaS's portal, with Paddle
 // as the merchant of record.
