@@ -1,0 +1,94 @@
+---
+// refunds.astro - Refund Policy, which Paddle's website review asks for.
+// Refunds go through Paddle (or Apple, for the App Store), never by email to
+// us. As the portal does it: a purchase refunded in full revokes its license,
+// a renewal refunded takes back its year, and Enterprise's subscription is
+// canceled with its license.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { legal, REFUND_DAYS } from '../data/legal';
+
+const pageTitle = 'Refund Policy — packwing';
+const pageDescription = `A full refund of any packwing license payment on request within ${REFUND_DAYS} days, through Paddle, our merchant of record.`;
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  path="/refunds"
+  keywords="packwing refund policy, packwing refund, packwing pro refund"
+>
+  <section class="section prose-top">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Legal</span>
+        <h1 class="section-title"><span class="text-gradient-white">Refund Policy</span></h1>
+      </div>
+
+      <div class="prose">
+        <h2 id="policy">A full refund within {REFUND_DAYS} days</h2>
+        <p>
+          If packwing is not right for you, any payment for a license on the portal is refunded in full on request
+          within {REFUND_DAYS} days of the payment. That holds for buying Pro, for renewing it, and for every Enterprise
+          payment, monthly or yearly. You do not need to give a reason.
+        </p>
+
+        <h2 id="how">How to ask for a refund</h2>
+        <p>
+          Paddle.com is our merchant of record: it sold you the license, and it handles refunds. Ask through Paddle, not
+          by email to us:
+        </p>
+        <ol>
+          <li>Go to <a href="https://paddle.net" target="_blank" rel="noopener noreferrer">paddle.net</a>.</li>
+          <li>Find your order with the email address you paid with.</li>
+          <li>Ask for a refund of the payment.</li>
+        </ol>
+        <p>
+          The money goes back to the payment method you used. How long it takes to arrive depends on your bank or card
+          provider.
+        </p>
+
+        <h2 id="app-store">Pro bought in the App Store</h2>
+        <p>
+          In packwing from the App Store, Pro is sold by Apple, and Apple decides on its refunds. Ask at{' '}
+          <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener noreferrer">reportaproblem.apple.com</a
+          >.
+        </p>
+
+        <h2 id="after">What happens after a refund</h2>
+        <ul>
+          <li>
+            <strong>Pro's purchase:</strong> the license is revoked. The portal issues no more keys for it, and it can no
+            longer be renewed.
+          </li>
+          <li>
+            <strong>A renewal of Pro:</strong> the year of new versions it added is taken back, and your key says so.
+          </li>
+          <li>
+            <strong>An Enterprise payment for a period:</strong> the license is revoked, and the subscription is canceled
+            at once, so nothing more is charged for it.
+          </li>
+          <li>
+            <strong>Please remove the key.</strong> A key is checked on your computer, so we cannot recall it: after a
+            refund, remove it in Settings › License.
+          </li>
+          <li>
+            <strong>Nothing you made is touched.</strong> Archives and files stay as they are, and packwing goes on as
+            Free.
+          </li>
+        </ul>
+
+        <h2 id="other">Partial refunds and credits</h2>
+        <p>A partial refund or a credit does not revoke a license or cancel a subscription.</p>
+
+        <h2 id="contact">Questions</h2>
+        <p>
+          For a payment or a refund, contact Paddle at{' '}
+          <a href="https://paddle.net" target="_blank" rel="noopener noreferrer">paddle.net</a>. For anything else:{' '}
+          <a href={`mailto:${legal.contactEmail}`}>{legal.contactEmail}</a>.
+        </p>
+
+        <p class="updated">Last updated {legal.updated}.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

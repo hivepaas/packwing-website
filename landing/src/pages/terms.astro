@@ -1,0 +1,204 @@
+---
+// terms.astro - Terms of Service for buying and using a packwing license,
+// which Paddle's website review asks for. The seller's details are in
+// src/data/legal.ts, as on hivepaas.com, whose Paddle account sells them.
+// Pro is bought once, Enterprise by the seat, as the portal sells them.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { legal, GRACE_DAYS, REFUND_DAYS, RENEWAL_WINDOW_DAYS, TRIAL_DAYS } from '../data/legal';
+import { LICENSE_URL, POLICIES_DOC_URL } from '../data/site';
+
+const pageTitle = 'Terms of Service — packwing';
+const pageDescription =
+  'The terms for buying and using a packwing license: Pro bought once, Enterprise by the seat. Paddle.com is the merchant of record for orders on the portal; the App Store sells Pro in its apps.';
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDescription}
+  path="/terms"
+  keywords="packwing terms of service, packwing terms, packwing pro license terms, packwing enterprise terms"
+>
+  <section class="section prose-top">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Legal</span>
+        <h1 class="section-title"><span class="text-gradient-white">Terms of Service</span></h1>
+      </div>
+
+      <div class="prose">
+        <p>
+          These terms apply when you buy or use a packwing license key, and when you use the HivePaaS portal at{' '}
+          <a href="https://portal.hivepaas.com">portal.hivepaas.com</a> for it. packwing licenses are sold by{' '}
+          {legal.entityName}, {legal.address} (“we”, “us”). By starting a trial or buying a license, you agree to them.
+        </p>
+
+        <h2 id="software">1. packwing and licenses</h2>
+        <ul>
+          <li>
+            <strong>packwing is free software.</strong> It is released under the{' '}
+            <a href={LICENSE_URL} target="_blank" rel="noopener noreferrer">GNU General Public License v3.0</a>. These
+            terms do not limit any right that license gives you.
+          </li>
+          <li>
+            <strong>Free has no time limit.</strong> Without a license key, packwing runs as Free, with its limits.
+          </li>
+          <li>
+            <strong>A license is a key.</strong> A key gives the plan you bought to your account, on your computers.
+            Enterprise gives it to as many people as you have seats.
+          </li>
+          <li>
+            <strong>Nothing is taken away by a license ending.</strong> What packwing made and what you keep in it stay
+            yours, and a policy your organization sets is never held back by a plan.
+          </li>
+        </ul>
+
+        <h2 id="orders">2. Orders and payment</h2>
+        <blockquote>
+          Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all
+          our orders. Paddle provides all customer service inquiries and handles returns.
+        </blockquote>
+        <ul>
+          <li>
+            When you buy a license on the portal, you buy it from Paddle, under{' '}
+            <a href="https://www.paddle.com/legal/checkout-buyer-terms" target="_blank" rel="noopener noreferrer"
+              >Paddle's buyer terms</a
+            >. Paddle takes the payment, charges and remits sales tax, issues invoices and receipts, and handles refunds
+            and payment questions.
+          </li>
+          <li>
+            Prices on our website are in US dollars, before tax. Tax is calculated at checkout from your location, and the
+            checkout may show the price in your currency.
+          </li>
+          <li>We never see or store your card or other payment details.</li>
+        </ul>
+
+        <h2 id="app-store">3. Pro from the App Store</h2>
+        <p>
+          In packwing from the App Store, Pro is bought from Apple, under Apple's terms: Apple takes the payment and
+          handles its refunds, and section 2 and our Refund Policy do not apply to it.
+        </p>
+
+        <h2 id="pro">4. Pro, bought once</h2>
+        <ul>
+          <li>
+            Pro is paid once, not by subscription, and nothing is charged again unless you renew. It comes with a year of
+            new versions.
+          </li>
+          <li>
+            Every version of packwing released in that year stays Pro on your computers for as long as you use it, with
+            every fix of that version line, security fixes among them.
+          </li>
+          <li>
+            A version released after your year runs as Free until you renew. Renewing adds a year of new versions, at the
+            renewal price while your year runs and for {RENEWAL_WINDOW_DAYS} days after it ends, and at the purchase price
+            after that.
+          </li>
+        </ul>
+
+        <h2 id="enterprise">5. Enterprise, by the seat</h2>
+        <ul>
+          <li>
+            Enterprise is a subscription, billed monthly or yearly, for a number of seats. It renews at the end of each
+            period, at the price then in force, until you cancel it.
+          </li>
+          <li>Seats can be changed at any time; a change is charged or credited pro rata.</li>
+          <li>
+            You can cancel at any time, from your account's subscriptions on the portal. Enterprise then lasts to the end
+            of the period you paid for, and is not renewed.
+          </li>
+          <li>
+            If a renewal payment fails, Paddle retries it for a while, which an Enterprise key's grace covers (see{' '}
+            <a href="#keys">License keys</a>). If it is still not paid, the subscription is canceled.
+          </li>
+        </ul>
+
+        <h2 id="trial">6. The free trial</h2>
+        <p>
+          The {TRIAL_DAYS}-day trial of Pro needs no card and is not a purchase: nothing is charged, and when it ends
+          packwing runs as Free again unless you buy Pro. There is one trial per account.
+        </p>
+
+        <h2 id="keys">7. License keys</h2>
+        <ul>
+          <li>
+            The portal shows your key and emails it to you. packwing checks a key on your computer, and sends nothing
+            about it, so it works without internet access.
+          </li>
+          <li>
+            An organization can turn on Enterprise's <code>LicenseRefresh</code> policy: packwing then asks the portal once
+            a day for a newer key, sending the key and nothing else (see{' '}
+            <a href={POLICIES_DOC_URL} target="_blank" rel="noopener noreferrer">the policies</a>).
+          </li>
+          <li>
+            An Enterprise key keeps working for {GRACE_DAYS} days after the period it was paid for. A Pro key has no grace:
+            its date is the end of its year of new versions, not of the license. A trial key ends with the trial.
+          </li>
+          <li>
+            A key carries your account's name and email address. Keep it private: do not publish it, or share it beyond
+            the people it is for.
+          </li>
+        </ul>
+
+        <h2 id="refunds">8. Refunds</h2>
+        <p>
+          Any payment on the portal is refunded in full on request within {REFUND_DAYS} days, through Paddle. See our{' '}
+          <a href="/refunds">Refund Policy</a>.
+        </p>
+
+        <h2 id="account">9. Your portal account</h2>
+        <ul>
+          <li>Give accurate details, keep your sign-in safe, and tell us if someone else uses your account.</li>
+          <li>
+            We may suspend or close an account that is used for fraud, to abuse the trial, or to attack the portal, and
+            revoke its licenses.
+          </li>
+          <li>You can ask us to close your account at any time.</li>
+        </ul>
+
+        <h2 id="availability">10. Availability and support</h2>
+        <ul>
+          <li>
+            We try to keep the portal available, but do not promise that it always will be. packwing does not depend on
+            it: keys are checked on your computer, and a key also arrives by email.
+          </li>
+          <li>For help, see <a href="/support">Support</a>.</li>
+        </ul>
+
+        <h2 id="warranty">11. Disclaimer</h2>
+        <p>
+          packwing is provided “as is”, as the GPL-3.0 says, and licenses and the portal are provided “as is” too,
+          without warranties of any kind, to the extent the law allows. This does not affect rights that you have as a
+          consumer and that cannot be excluded.
+        </p>
+
+        <h2 id="liability">12. Limitation of liability</h2>
+        <p>
+          To the extent the law allows, we are not liable for indirect or consequential loss, or for loss of data, profit
+          or business, and our total liability for any claim is limited to what you paid for your license in the 12
+          months before it. Nothing in these terms limits liability that cannot be limited by law.
+        </p>
+
+        <h2 id="changes">13. Changes to these terms</h2>
+        <p>
+          We may change these terms. We will post the new version here and, for a change that matters, tell account
+          holders by email before it applies. A change does not apply to what you have already paid for.
+        </p>
+
+        <h2 id="law">14. Governing law</h2>
+        <p>
+          These terms are governed by {legal.governingLaw}. If you are a consumer, you also keep the protection of the
+          mandatory laws of the country where you live.
+        </p>
+
+        <h2 id="contact">15. Contact</h2>
+        <p>
+          {legal.entityName}, {legal.address}. Email: <a href={`mailto:${legal.contactEmail}`}>{legal.contactEmail}</a>.
+          For an order, a payment or a refund on the portal, contact Paddle at{' '}
+          <a href="https://paddle.net" target="_blank" rel="noopener noreferrer">paddle.net</a>.
+        </p>
+
+        <p class="updated">Last updated {legal.updated}.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
